@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contacto — Ficha personal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="encabezado">
+      <div class="contenedor encabezado-contenido">
+        <div class="encabezado-izquierda">
+          <h1 class="titulo">Ficha personal</h1>
+          <p class="subtitulo">Perfil del estudiante</p>
+        </div>
+        <div class="encabezado-derecha">
+          <button
+            id="themeToggle"
+            class="boton-tema"
+            aria-pressed="false"
+            title="Cambiar tema"
+          >
+            <span class="label">Oscuro</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="contenedor">
+      <section class="bloque-superior">
+        <div class="caja-avatar">
+          <img
+            src="img/FotoPerfil.jpeg"
+            alt="Foto de Tomas Figini"
+            class="foto-perfil"
+          />
+        </div>
+        <nav class="panel-nav">
+          <h2 class="nombre">Tomas Figini</h2>
+          <ul class="lista-botones">
+            <li>
+              <a class="boton-nav" href="index.html" data-action="home">HOME</a>
+            </li>
+            <li>
+              <a
+                class="boton-nav"
+                href="https://tomasfiginiuade.github.io/Senshi-sushi/"
+                data-action="local"
+                >Local Com</a
+              >
+            </li>
+            <li>
+              <a
+                class="boton-nav"
+                href="https://tomasfiginiuade.github.io/FanPage-Tomas-Figini-1098500/"
+                data-action="fan"
+                >Fan Page</a
+              >
+            </li>
+            <li>
+              <a class="boton-nav" href="contacto.html" data-action="contacto"
+                >Contacto</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </section>
+
+      <section style="margin: 1.5rem 0 2rem">
+        <h2 id="contacto-title" style="margin: 0 0 1rem 0">Contacto</h2>
+        <form id="contact-form" action="#" method="post" novalidate>
+          <div style="margin-bottom: 0.75rem">
+            <label for="nombre" style="display: block; margin-bottom: 0.3rem"
+              >Nombre completo</label
+            >
+            <input
+              id="nombre"
+              name="nombre"
+              type="text"
+              required
+              aria-describedby="error-nombre"
+              style="
+                width: 100%;
+                padding: 0.6rem;
+                border: 1px solid var(--border);
+                border-radius: 8px;
+                background: var(--card-bg);
+                color: var(--text);
+              "
+            />
+            <p class="error-campo" id="error-nombre" aria-live="polite"></p>
+          </div>
+          <div style="margin-bottom: 0.75rem">
+            <label for="email" style="display: block; margin-bottom: 0.3rem"
+              >Email</label
+            >
+            <input
+              id="email"
+              name="email"
+              type="email"
+              required
+              aria-describedby="error-email"
+              style="
+                width: 100%;
+                padding: 0.6rem;
+                border: 1px solid var(--border);
+                border-radius: 8px;
+                background: var(--card-bg);
+                color: var(--text);
+              "
+            />
+            <p class="error-campo" id="error-email" aria-live="polite"></p>
+          </div>
+          <div style="margin-bottom: 0.9rem">
+            <label
+              for="comentario"
+              style="display: block; margin-bottom: 0.3rem"
+              >Comentario</label
+            >
+            <textarea
+              id="comentario"
+              name="comentario"
+              rows="5"
+              required
+              aria-describedby="error-comentario"
+              style="
+                width: 100%;
+                padding: 0.6rem;
+                border: 1px solid var(--border);
+                border-radius: 8px;
+                background: var(--card-bg);
+                color: var(--text);
+              "
+            ></textarea>
+            <p class="error-campo" id="error-comentario" aria-live="polite"></p>
+          </div>
+          <button type="submit" class="btn btn--sm">Enviar</button>
+        </form>
+      </section>
+    </main>
+    <footer class="pie">
+      <div class="contenedor pie-contenido">
+        <span>© <span id="year"></span> Todos los derechos reservados.</span>
+        <a
+          class="boton boton--chico"
+          href="https://github.com/TomasFiginiUADE/Parcial-Integrador"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Ver en GitHub</a
+        >
+      </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>

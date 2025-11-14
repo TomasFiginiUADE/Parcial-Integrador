@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ficha personal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="encabezado">
+      <div class="contenedor encabezado-contenido">
+        <div class="encabezado-izquierda">
+          <h1 class="titulo">Ficha personal</h1>
+          <p class="subtitulo">Perfil del estudiante</p>
+        </div>
+        <div class="encabezado-derecha">
+          <button
+            id="themeToggle"
+            class="boton-tema"
+            aria-pressed="false"
+            title="Cambiar tema"
+          >
+            <span class="label">Oscuro</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="contenedor">
+      <section class="bloque-superior">
+        <div class="caja-avatar">
+          <img
+            src="img/FotoPerfil.jpeg"
+            alt="Foto de Tomas Figini"
+            class="foto-perfil"
+          />
+        </div>
+        <nav class="panel-nav">
+          <h2 class="nombre">Tomas Figini</h2>
+          <ul class="lista-botones">
+            <li>
+              <button type="button" class="boton-nav" data-action="home">
+                HOME
+              </button>
+            </li>
+            <li>
+              <a
+                class="boton-nav"
+                href="https://tomasfiginiuade.github.io/Senshi-sushi/"
+                data-action="local"
+                >Local Com</a
+              >
+            </li>
+            <li>
+              <a
+                class="boton-nav"
+                href="https://tomasfiginiuade.github.io/FanPage-Tomas-Figini-1098500/"
+                data-action="fan"
+                >Fan Page</a
+              >
+            </li>
+            <li>
+              <a class="boton-nav" href="contacto.html" data-action="contacto"
+                >Contacto</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </section>
+
+      <section class="rejilla-info">
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">Nombre completo</h3>
+          <p class="tarjeta-dato">Tomas Federico Figini</p>
+        </div>
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">Número de legajo</h3>
+          <p class="tarjeta-dato">1098500</p>
+        </div>
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">Materia</h3>
+          <p class="tarjeta-dato">Diseño y desarrollo web</p>
+        </div>
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">Universidad</h3>
+          <p class="tarjeta-dato">UADE</p>
+        </div>
+      </section>
+    </main>
+    <footer class="pie">
+      <div class="contenedor pie-contenido">
+        <span>© <span id="year"></span> Todos los derechos reservados.</span>
+        <a
+          class="boton boton--chico"
+          href="https://github.com/TomasFiginiUADE/Parcial-Integrador"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Ver en GitHub</a
+        >
+      </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
